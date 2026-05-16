@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Panchamrit AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Welcome Page -->
+  <div id="welcome">
+    <div class="hero">
+      <img src="avatar.png" alt="Panchamrit AI" class="hero-avatar">
+      <h1>Welcome to <span>Panchamrit AI</span></h1>
+      <p>Discover delicious recipes from your ingredients — powered by smart cooking magic!</p>
+      <button onclick="showChat()">🍲 Start Cooking</button>
+    </div>
+
+    <!-- Floating food icons -->
+    <div class="floating-icons">
+      <img src="tomato (1).png" class="icon tomato" alt="Tomato">
+      <img src="tomato (4).png" class="icon onion" alt="Onion">
+      <img src="tomato (2).png" class="icon garlic" alt="Garlic">
+      <img src="tomato (3).png" class="icon cilantro" alt="Cilantro">
+    </div>
+  </div>
+
+  <!-- Chat Page -->
+  <div id="chat">
+    <div id="chatbox">
+      <div class="header">
+        <img src="avatar.png" alt="Panchamrit AI" class="avatar">
+        <span>Panchamrit AI 🍲</span>
+      </div>
+      <div id="messages"></div>
+      <div class="input-area">
+        <input id="ingredients" placeholder="Type ingredients here..." />
+        <button class="get-btn" onclick="getRecipe()">Get Recipe</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
